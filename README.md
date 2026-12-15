@@ -2,6 +2,12 @@
 
 **Decision:** Should a cash desk use contractual dates alone, or adjust its weekly coupon cash forecast for call notices and settlement timing?
 
+## Result preview
+
+![Holdout coupon cash and forecast band above weekly errors for the contractual calendar and calibrated forecasts.](./preview.png)
+
+Actual chart from the executed notebook. Across 78 holdout weeks, calibration cut weekly mean absolute error from $202,316 to $131,397.
+
 **Start with [the executed Jupyter notebook](Coupon%20Cash%20Forecast.ipynb).** Its stored results and chart are visible without running Python. Re-run it with a different notice cutoff, posting buffer, portfolio scope, training windows, or target interval coverage.
 
 Across 78 untouched weekly holdout windows, this synthetic test lowered mean absolute error from **$202,316.08** (contractual calendar) to **$133,008.05** (notice-adjusted forecasts) and **$131,396.80** (residual calibration). Bias, measured forecast minus realized, moved from **+$58,065.36** to **−$224.99**. The nominal 90% weekly band covered **93.59%** of observed windows. The base case suggests using known notice evidence and monitoring the residual cushion, not treating the band as a guarantee.
