@@ -4,7 +4,7 @@
 
 ## Result preview
 
-[Open the quick HTML preview](https://rydham-analytics-previews-0100.vercel.app/coupon-cash-forecast/)
+[Open the standalone interactive demo](https://rydham-analytics-previews-0100.vercel.app/coupon-cash-forecast/)
 
 ![Holdout coupon cash and forecast band above weekly errors for the contractual calendar and calibrated forecasts.](./preview.png)
 
