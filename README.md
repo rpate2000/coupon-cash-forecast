@@ -4,6 +4,8 @@
 
 ## Result preview
 
+[Open the quick HTML preview](https://rydham-analytics-previews-0100.vercel.app/coupon-cash-forecast/)
+
 ![Holdout coupon cash and forecast band above weekly errors for the contractual calendar and calibrated forecasts.](./preview.png)
 
 Actual chart from the executed notebook. Across 78 holdout weeks, calibration cut weekly mean absolute error from $202,316 to $131,397.
